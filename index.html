@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali, Salohiddin, Jahongir — IT yo'li</title>
+  <meta name="description" content="Farg'ona shahar 1-sonli texnikumi, Axborot texnologiyalari yo'nalishi: Ali, Salohiddin va Jahongirning hobbilari, orzulari va karyera yo'llari.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Uch o'quvchi, uch orzu — bitta yo'l: IT">
+  <meta property="og:description" content="Farg'ona shahar 1-sonli texnikumi o'quvchilari Ali, Salohiddin va Jahongirning karyera yo'llari.">
+  <meta property="og:url" content="https://ilhomjon1502.github.io/AliJahongirSalohiddinTexnikum/">
+  <meta property="og:image" content="https://ilhomjon1502.github.io/AliJahongirSalohiddinTexnikum/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <!-- Orqa fondagi jilolanuvchi rangli dog'lar -->
+  <div class="bg-glow" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <!-- Skroll progress chizig'i -->
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">IT<span>·</span>Uchlik</a>
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy menyu">
+        <a href="#jamoa">Jamoa</a>
+        <a href="#yollar">Yo'llar</a>
+        <a href="#hobbi">Hobbi</a>
+        <a href="#osish">O'sish</a>
+        <a href="#test">Test</a>
+        <a href="#reja">Reja</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Tungi yoki kunduzgi rejim">🌙</button>
+        <a href="#test" class="btn btn-primary btn-sm">Testni boshlash</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Farg'ona shahar 1-sonli texnikumi · Axborot texnologiyalari</span>
+          <h1>Uch o'quvchi,<br>uch orzu:<br><span class="typed-line"><span class="hl" id="typed">dasturlash</span><span class="caret" aria-hidden="true"></span></span></h1>
+          <p><b>Ali</b>, <b>Salohiddin</b> va <b>Jahongir</b> — IT yo'nalishida o'qiymiz. Orzularimiz har xil, lekin ularga olib boradigan poydevor bitta: bilim va mashq. Bu sayt — bizning karyera yo'l xaritamiz.</p>
+          <div class="hero-actions">
+            <a href="#jamoa" class="btn btn-primary">Biz bilan tanishing</a>
+            <a href="#test" class="btn btn-outline">🧭 Qaysi yo'l meniki?</a>
+          </div>
+          <div class="stats">
+            <div><b data-count="3">3</b><small>o'quvchi</small></div>
+            <div><b data-count="3">3</b><small>orzu</small></div>
+            <div><b data-count="1">1</b><small>yo'nalish — IT</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="roads" id="roads" viewBox="0 0 400 440">
+            <!-- Uchta yo'l: bitta start nuqtasidan tarmoqlanadi -->
+            <path class="road-bg" d="M200 400 C200 320 85 300 85 215 S90 140 90 112"/>
+            <path class="road-bg" d="M200 400 C200 300 200 240 200 92"/>
+            <path class="road-bg" d="M200 400 C200 320 315 310 315 235 S310 175 310 152"/>
+
+            <path id="roadA" class="road road-a" d="M200 400 C200 320 85 300 85 215 S90 140 90 112"/>
+            <path id="roadS" class="road road-s" d="M200 400 C200 300 200 240 200 92"/>
+            <path id="roadJ" class="road road-j" d="M200 400 C200 320 315 310 315 235 S310 175 310 152"/>
+
+            <circle r="7" class="dot dot-a"><animateMotion dur="4.6s" repeatCount="indefinite"><mpath href="#roadA"/></animateMotion></circle>
+            <circle r="7" class="dot dot-s"><animateMotion dur="5.4s" begin="0.7s" repeatCount="indefinite"><mpath href="#roadS"/></animateMotion></circle>
+            <circle r="7" class="dot dot-j"><animateMotion dur="4s" begin="1.4s" repeatCount="indefinite"><mpath href="#roadJ"/></animateMotion></circle>
+
+            <circle cx="200" cy="400" r="22" class="start"/>
+            <text x="200" y="406" class="start-t">IT</text>
+
+            <!-- Yo'llar oxiridagi suratlar -->
+            <clipPath id="clipA"><circle cx="90" cy="80" r="36"/></clipPath>
+            <clipPath id="clipS"><circle cx="200" cy="60" r="36"/></clipPath>
+            <clipPath id="clipJ"><circle cx="310" cy="120" r="36"/></clipPath>
+            <g class="face face-a">
+              <image href="img/ali-yuz.webp" x="54" y="44" width="72" height="72" clip-path="url(#clipA)"/>
+              <circle cx="90" cy="80" r="37.5"/>
+              <text x="90" y="139">Ali</text>
+            </g>
+            <g class="face face-s">
+              <image href="img/salohiddin-yuz.webp" x="164" y="24" width="72" height="72" clip-path="url(#clipS)"/>
+              <circle cx="200" cy="60" r="37.5"/>
+              <text x="200" y="119">Salohiddin</text>
+            </g>
+            <g class="face face-j">
+              <image href="img/jahongir-yuz.webp" x="274" y="84" width="72" height="72" clip-path="url(#clipJ)"/>
+              <circle cx="310" cy="120" r="37.5"/>
+              <text x="310" y="179">Jahongir</text>
+            </g>
+          </svg>
+
+          <div class="float f1"><span class="fi a">🛡️</span><span><b class="ca">Ichki ishlar</b><small>Ali</small></span></div>
+          <div class="float f2"><span class="fi s">🌍</span><span><b class="cs">London</b><small>Salohiddin</small></span></div>
+          <div class="float f3"><span class="fi j">💻</span><span><b class="cj">Dasturchi</b><small>Jahongir</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ko'nikmalar lentasi -->
+    <div class="ribbon" aria-label="Ko'nikmalar va qiziqishlar">
+      <div class="ribbon-track" id="ribbonTrack">
+        <div class="ribbon-set">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Git</span><span>Tarmoqlar</span><span>Kiberxavfsizlik</span><span>Ingliz tili</span><span>⚽ Futbol</span><span>🎮 PUBG</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Jamoa -->
+    <section id="jamoa">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Jamoa</div>
+          <h2>Biz kimmiz?</h2>
+          <p>Suratni bosib kattalashtiring yoki har birimizning shaxsiy rejamizni oching.</p>
+        </div>
+        <div class="team">
+          <article class="member a">
+            <button class="photo" type="button" data-src="img/ali.webp" aria-label="Ali suratini kattalashtirish">
+              <img src="img/ali.webp" width="720" height="900" alt="Alijon (Ali) Aminjonov" loading="lazy">
+            </button>
+            <div class="member-body">
+              <h3>Alijon (Ali) Aminjonov</h3>
+              <p class="role">Axborot texnologiyalari</p>
+              <dl>
+                <div><dt>🎮 Hobbi</dt><dd>Virtual o'yinlar (PUBG)</dd></div>
+                <div><dt>🎯 Orzu</dt><dd>Ichki ishlarga yordam berish</dd></div>
+              </dl>
+              <a class="btn btn-outline" href="#reja" data-plan="a">Alining rejasi →</a>
+            </div>
+          </article>
+
+          <article class="member s">
+            <button class="photo" type="button" data-src="img/salohiddin.webp" aria-label="Salohiddin suratini kattalashtirish">
+              <img src="img/salohiddin.webp" width="720" height="900" alt="Salohiddin Madaminov" loading="lazy">
+            </button>
+            <div class="member-body">
+              <h3>Salohiddin Madaminov</h3>
+              <p class="role">Axborot texnologiyalari</p>
+              <dl>
+                <div><dt>⚽ Hobbi</dt><dd>Futbol o'ynash va tomosha qilish</dd></div>
+                <div><dt>🎯 Orzu</dt><dd>Londonda yashash</dd></div>
+              </dl>
+              <a class="btn btn-outline" href="#reja" data-plan="s">Salohiddinning rejasi →</a>
+            </div>
+          </article>
+
+          <article class="member j">
+            <button class="photo" type="button" data-src="img/jahongir.webp" aria-label="Jahongir suratini kattalashtirish">
+              <img src="img/jahongir.webp" width="720" height="900" alt="Jahongir Polvonov" loading="lazy">
+            </button>
+            <div class="member-body">
+              <h3>Jahongir Polvonov</h3>
+              <p class="role">Axborot texnologiyalari</p>
+              <dl>
+                <div><dt>⚽ Hobbi</dt><dd>Futbol o'ynash va tomosha qilish</dd></div>
+                <div><dt>🎯 Orzu</dt><dd>Kompyuter dasturchisi bo'lish</dd></div>
+              </dl>
+              <a class="btn btn-outline" href="#reja" data-plan="j">Jahongirning rejasi →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Karyera yo'llari -->
+    <section class="band" id="yollar">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Karyera yo'llari</div>
+          <h2>Uch orzu — uch yo'l</h2>
+          <p>Kartani bosing: nimalarni o'rganish kerakligi va qiyin tomonlari ochiladi.</p>
+        </div>
+        <div class="paths-grid">
+          <article class="path-card a" tabindex="0" role="button" aria-pressed="false">
+            <div class="pc-inner">
+              <div class="pc-front">
+                <div class="pc-num">01</div>
+                <div class="icon">🛡️</div>
+                <h3>IT va ichki ishlar</h3>
+                <p>Kiberxavfsizlikni o'rganib, ichki ishlar sohasiga texnologiya bilan yordam berish: internet firibgarligiga qarshi kurashish, ma'lumotlarni himoyalash.</p>
+                <div class="who"><img src="img/ali-yuz.webp" width="40" height="40" alt=""><span><b>Ali</b>ning yo'li</span></div>
+                <span class="pc-hint">Bosing ↻</span>
+              </div>
+              <div class="pc-back">
+                <h4>✅ O'rganish kerak</h4>
+                <ul class="plus">
+                  <li>Tarmoqlar va Linux asoslari</li>
+                  <li>Kiberxavfsizlik va Python</li>
+                  <li>Huquq asoslari va intizom</li>
+                </ul>
+                <h4>⚠️ Qiyin tomoni</h4>
+                <ul class="minus">
+                  <li>Mas'uliyat juda katta</li>
+                  <li>Bilimni muntazam yangilab turish kerak</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="path-card s" tabindex="0" role="button" aria-pressed="false">
+            <div class="pc-inner">
+              <div class="pc-front">
+                <div class="pc-num">02</div>
+                <div class="icon">🌍</div>
+                <h3>Xalqaro yo'l: London</h3>
+                <p>IT mutaxassisligi va kuchli ingliz tili bilan Buyuk Britaniyada o'qish yoki ishlash imkoniyatiga tayyorlanish.</p>
+                <div class="who"><img src="img/salohiddin-yuz.webp" width="40" height="40" alt=""><span><b>Salohiddin</b>ning yo'li</span></div>
+                <span class="pc-hint">Bosing ↻</span>
+              </div>
+              <div class="pc-back">
+                <h4>✅ O'rganish kerak</h4>
+                <ul class="plus">
+                  <li>Ingliz tili va IELTS</li>
+                  <li>Talab yuqori bo'lgan IT ko'nikma</li>
+                  <li>Inglizcha portfolio va rezyume</li>
+                </ul>
+                <h4>⚠️ Qiyin tomoni</h4>
+                <ul class="minus">
+                  <li>O'qish yoki ish vizasi talab qilinadi</li>
+                  <li>Raqobat kuchli, xarajat katta</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="path-card j" tabindex="0" role="button" aria-pressed="false">
+            <div class="pc-inner">
+              <div class="pc-front">
+                <div class="pc-num">03</div>
+                <div class="icon">💻</div>
+                <h3>Kompyuter dasturchisi</h3>
+                <p>Saytlar, ilovalar va dasturlar yaratish. G'oyani ishlaydigan mahsulotga aylantiradigan mutaxassis bo'lish.</p>
+                <div class="who"><img src="img/jahongir-yuz.webp" width="40" height="40" alt=""><span><b>Jahongir</b>ning yo'li</span></div>
+                <span class="pc-hint">Bosing ↻</span>
+              </div>
+              <div class="pc-back">
+                <h4>✅ O'rganish kerak</h4>
+                <ul class="plus">
+                  <li>HTML, CSS, JavaScript</li>
+                  <li>Algoritmlar, ma'lumotlar bazasi, Git</li>
+                  <li>Real loyihalar va portfolio</li>
+                </ul>
+                <h4>⚠️ Qiyin tomoni</h4>
+                <ul class="minus">
+                  <li>Xato qidirishga sabr kerak</li>
+                  <li>Texnologiyalar tez o'zgaradi</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="compare">
+          <table>
+            <thead>
+              <tr><th>Ko'nikma</th><th>🛡️ Ichki ishlar</th><th>🌍 London</th><th>💻 Dasturchi</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Dasturlash</td><td><i class="r3"></i></td><td><i class="r4"></i></td><td><i class="r5"></i></td></tr>
+              <tr><td>Ingliz tili</td><td><i class="r3"></i></td><td><i class="r5"></i></td><td><i class="r4"></i></td></tr>
+              <tr><td>Tarmoq va xavfsizlik</td><td><i class="r5"></i></td><td><i class="r3"></i></td><td><i class="r3"></i></td></tr>
+              <tr><td>Jamoada ishlash</td><td><i class="r5"></i></td><td><i class="r4"></i></td><td><i class="r4"></i></td></tr>
+              <tr><td>Jismoniy tayyorgarlik</td><td><i class="r4"></i></td><td><i class="r2"></i></td><td><i class="r2"></i></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">* Chiziqlar uzunligi — har bir yo'lda ko'nikma qanchalik muhimligining taxminiy bahosi.</p>
+      </div>
+    </section>
+
+    <!-- Hobbi -->
+    <section id="hobbi">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Darsdan tashqari</div>
+          <h2>Hobbilarimiz</h2>
+          <p>Sevimli mashg'ulot ham karyerada asqotadigan fazilatlarni beradi.</p>
+        </div>
+        <div class="hobbies">
+          <article class="hobby">
+            <div class="stage pitch" aria-hidden="true">
+              <span class="ball">⚽</span>
+              <span class="shadow"></span>
+            </div>
+            <div class="hobby-body">
+              <h3>Futbol</h3>
+              <p><b>Salohiddin</b> va <b>Jahongir</b> futbol o'ynashni ham, tomosha qilishni ham yaxshi ko'radi.</p>
+              <ul class="tags"><li>Jamoaviy ish</li><li>Chidamlilik</li><li>Intizom</li></ul>
+            </div>
+          </article>
+          <article class="hobby">
+            <div class="stage arena" aria-hidden="true">
+              <span class="radar"></span>
+              <span class="aim"></span>
+              <span class="pad">🎮</span>
+            </div>
+            <div class="hobby-body">
+              <h3>Virtual o'yinlar (PUBG)</h3>
+              <p><b>Ali</b>ning sevimli mashg'uloti — virtual o'yinlar, ayniqsa PUBG.</p>
+              <ul class="tags"><li>Tez qaror qabul qilish</li><li>Strategiya</li><li>Diqqat</li></ul>
+            </div>
+          </article>
+        </div>
+        <p class="balance">⏱️ Oltin qoida: avval dars va mashq, keyin o'yin.</p>
+      </div>
+    </section>
+
+    <!-- O'sish: grafik va kalkulyator -->
+    <section class="band" id="osish">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Mashqning kuchi</div>
+          <h2>Ko'nikma qanday o'sadi?</h2>
+          <p>Slayderni suring — mashq rejimiga qarab natija qanchalik farq qilishini ko'ring.</p>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-legend">
+            <span class="lg d">🔥 Har kuni mashq</span>
+            <span class="lg w">📅 Haftada 2–3 marta</span>
+            <span class="lg l">🏫 Faqat darsda</span>
+          </div>
+          <svg class="chart" id="chart" viewBox="0 0 640 300" role="img" aria-label="Mashq rejimiga qarab 5 yillik ko'nikma o'sishi grafigi">
+            <g class="grid" id="chartGrid"></g>
+            <path class="line line-d" id="lineD"/>
+            <path class="line line-w" id="lineW"/>
+            <path class="line line-l" id="lineL"/>
+            <line class="cursor" id="cursorLine" y1="20" y2="260"/>
+            <circle class="pt pt-d" id="ptD" r="6"/>
+            <circle class="pt pt-w" id="ptW" r="6"/>
+            <circle class="pt pt-l" id="ptL" r="6"/>
+          </svg>
+          <div class="chart-controls">
+            <label for="year">Yil: <b id="yearLabel">2</b> <small id="yearHint"></small></label>
+            <input type="range" id="year" min="0" max="5" step="0.1" value="2">
+          </div>
+          <div class="chart-values">
+            <div class="cv d"><small>Har kuni</small><b id="vD">0</b></div>
+            <div class="cv w"><small>Haftada 2–3</small><b id="vW">0</b></div>
+            <div class="cv l"><small>Faqat darsda</small><b id="vL">0</b></div>
+          </div>
+          <p class="chart-note">* Grafik — g'oyani ko'rsatuvchi taxminiy model, aniq statistika emas.</p>
+        </div>
+
+        <div class="calc">
+          <div class="calc-input">
+            <label for="hours">Kuniga: <b id="hoursLabel">2</b> soat</label>
+            <input type="range" id="hours" min="0" max="8" step="0.5" value="2">
+            <div class="calc-scale"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span></div>
+            <fieldset class="years">
+              <legend>Necha yil davomida?</legend>
+              <label><input type="radio" name="years" value="1"><span>1 yil</span></label>
+              <label><input type="radio" name="years" value="2" checked><span>2 yil</span></label>
+              <label><input type="radio" name="years" value="3"><span>3 yil</span></label>
+            </fieldset>
+          </div>
+          <div class="calc-out">
+            <div class="big"><b id="totalHours">1 460</b><small>soat <span id="yearsText">2</span> yilda</small></div>
+            <div class="level">
+              <div class="level-bar"><span id="levelBar"></span></div>
+              <p id="levelText" aria-live="polite">Mustaqil kichik loyihalar qila olasiz. 🛠️</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Test -->
+    <section id="test">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Mini test</div>
+          <h2>Sizga qaysi yo'l mos?</h2>
+          <p>6 ta savol — rostini belgilang, natija faqat sizga ko'rinadi.</p>
+        </div>
+        <div class="quiz">
+          <div class="quiz-top">
+            <span id="qCount">1 / 6</span>
+            <div class="quiz-bar"><span id="qBar"></span></div>
+          </div>
+          <div class="quiz-body" id="qBody" aria-live="polite">
+            <noscript>Testni ishlatish uchun brauzerda JavaScript yoqilgan bo'lishi kerak.</noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reja -->
+    <section class="band" id="reja">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Yo'l xaritasi</div>
+          <h2>Orzuga 4 qadam</h2>
+          <p>Ismni tanlang — o'sha orzuga olib boradigan reja chiqadi.</p>
+        </div>
+        <div class="tabs" role="group" aria-label="Kimning rejasi">
+          <button type="button" class="tab a" data-plan="a" aria-pressed="true"><img src="img/ali-yuz.webp" width="32" height="32" alt="">Ali</button>
+          <button type="button" class="tab s" data-plan="s" aria-pressed="false"><img src="img/salohiddin-yuz.webp" width="32" height="32" alt="">Salohiddin</button>
+          <button type="button" class="tab j" data-plan="j" aria-pressed="false"><img src="img/jahongir-yuz.webp" width="32" height="32" alt="">Jahongir</button>
+        </div>
+        <p class="goal" id="planGoal" aria-live="polite"></p>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- Yakun -->
+    <section>
+      <div class="container">
+        <div class="contact-box">
+          <h2>Orzu — manzil. Bilim — yo'l.</h2>
+          <p>London ham, ichki ishlar ham, dasturchilik ham bugungi bitta soatlik mashqdan boshlanadi.</p>
+          <a href="#reja" class="btn btn-light">Rejaga qaytish ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rasmni kattalashtirib ko'rish -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Surat" hidden>
+    <button class="lb-btn lb-close" type="button" aria-label="Yopish">✕</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Oldingi surat">‹</button>
+    <figure>
+      <img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" aria-label="Keyingi surat">›</button>
+  </div>
+
+  <footer>
+    <div class="container">
+      © <span id="yearNow">2026</span> Ali · Salohiddin · Jahongir — Farg'ona shahar 1-sonli texnikumi
+    </div>
+  </footer>
+
+</body>
+</html>
